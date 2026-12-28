@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4ddd9">
+<title>I'm So Sorry ♡</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="petals" aria-hidden="true"><i>♡</i><i>✿</i><i>♡</i><i>✧</i><i>♡</i></div>
+<header class="header">
+  <button class="wordmark" id="restart" aria-label="Return to the cover"><span class="seal">♥</span> <span>for you<span class="sub">with all my heart</span></span></button>
+  <button class="outline" id="openContents">Contents</button>
+</header>
+<main>
+  <div class="stage">
+    <div class="book" id="book" aria-label="Interactive apology flipbook"></div>
+  </div>
+  <nav class="controls" aria-label="Book navigation">
+    <button id="prev" class="outline">Previous</button>
+    <div class="reading-progress">
+      <span id="counter" aria-live="polite">Cover</span>
+      <div class="meter" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="fill"></span></div>
+    </div>
+    <button id="next" class="primary">Open book</button>
+  </nav>
+  <p class="hint">Read at your own pace. There is no pressure to reply.</p>
+</main>
+<dialog id="contents">
+  <div class="dialog-heading"><h2>Every little page</h2><button class="outline" id="closeContents" aria-label="Close contents">×</button></div>
+  <div id="chapterList"></div>
+</dialog>
+<noscript>This flipbook needs JavaScript enabled.</noscript>
+</body>
+</html>
