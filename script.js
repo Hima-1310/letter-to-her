@@ -46,7 +46,7 @@ function createPhoto(chapter) {
   const sticker = el("div", "sticker");
   sticker.setAttribute("role", "img");
   sticker.setAttribute("aria-label", chapter.alt);
-  sticker.style.backgroundImage = "url(doodles-" + sheet + ".png)";
+  sticker.style.backgroundImage = "url(/letters-to-her/doodles-" + sheet + ".png)";
   sticker.style.backgroundPosition = (tile % 2 * 100) + "% " + (Math.floor(tile / 2) * 100) + "%";
   sticker.style.animationDelay = (index * -.3) + "s";
   // Put the tiny handwritten labels back onto the blank illustrated props.
